@@ -1,0 +1,11 @@
+Power BI Export Instructions
+===========================
+1. Open Power BI Desktop.
+2. Click 'Get Data' → 'Text/CSV' and import patients.csv, vaccine_distribution.csv, age_distribution.csv, and summary_metrics.csv.
+3. Create visuals:
+   - Bar chart: Vaccine vs Count from vaccine_distribution.csv
+   - Donut/Pie chart: Vaccine share from vaccine_distribution.csv
+   - Column chart: AgeGroup vs Count from age_distribution.csv
+   - Card visuals: Total Patients, Vaccinated, Pending, Pregnant from summary_metrics.csv
+   - Table: Patient details from patients.csv
+4. Arrange all visuals on one report page for a dashboard view.

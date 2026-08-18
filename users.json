@@ -1,0 +1,18 @@
+{
+  "admin": {
+    "password": "admin123",
+    "email": "admin@vaccination.com"
+  },
+  "doctor": {
+    "password": "doctor123",
+    "email": "doctor@vaccination.com"
+  },
+  "Shreeja Parasur": {
+    "password": "shreeja123",
+    "email": "parasur@gmail.com"
+  },
+  "sayali": {
+    "password": "sayali123",
+    "email": "sayali@gmail.com"
+  }
+}
